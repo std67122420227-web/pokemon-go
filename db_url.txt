@@ -1,0 +1,1 @@
+postgresql://pokemon_db_thgl_user:0FPH10Cyn7gb7ZZHXTgCeFnI89W7XkvJ@dpg-d697k77gi27c73cboiug-a.oregon-postgres.render.com/pokemon_db_thgl
